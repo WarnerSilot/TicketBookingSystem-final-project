@@ -1,5 +1,5 @@
-public abstract class Seat {
-
+public abstract class Seat implements Bookable {
+    
     private String seatNumber;
     private String type;
     private double price;
@@ -30,4 +30,16 @@ public abstract class Seat {
     public abstract double getPrice();
 
     public abstract void displayInfo();
+    
+    @Override
+    public void book() {
+        if (status.equals("Open")) {
+            status = "Booked";
+        }
+    }
+
+    @Override
+    public void cancel() {
+        status = "Open";
+    }
 }
