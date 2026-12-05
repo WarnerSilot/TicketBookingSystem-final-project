@@ -10,7 +10,7 @@ public abstract class Seat {
         this.type = type;
         this.price = price;
         this.status = "Open";
-
+    }
     public String getSeatNumber() {
         return seatNumber;
     }
@@ -30,6 +30,4 @@ public abstract class Seat {
     public abstract double getPrice();
 
     public abstract void displayInfo();
-        
-    }
 }
