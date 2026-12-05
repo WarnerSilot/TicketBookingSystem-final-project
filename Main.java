@@ -119,5 +119,26 @@ public class Main {
 
             System.out.println("Seat booked successfully.");
         }
+
+            if (count == 0) {
+                System.out.println("No seats selected.");
+                return;
+        }
+
+            System.out.println("\n=== TICKET SUMMARY ===");
+            System.out.println("Event: " + event);
+            System.out.println("Date: " + date);
+            System.out.println("Time: " + time);
+
+            for (int i = 0; i < count; i++) {
+
+            System.out.println("Seat: "
+                   + bookedSeats[i].getSeatNumber()
+                   + " | PHP " + bookedSeats[i].getPrice());
+        }
+
+            System.out.println("Total Seats: " + count);
+            System.out.println("Total: PHP " + total);
+            System.out.println("Booking successful!");
     }
 }
