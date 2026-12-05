@@ -11,7 +11,7 @@ public abstract class Seat {
         this.price = price;
         this.status = "Open";
 
-            public String getSeatNumber() {
+    public String getSeatNumber() {
         return seatNumber;
     }
 
