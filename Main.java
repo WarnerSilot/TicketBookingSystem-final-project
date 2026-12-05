@@ -70,7 +70,13 @@ public class Main {
     }
 
 
-    public static void bookSeats(Seat[] seats, Scanner sc) {
+    public static void bookSeats(Seat[] seats, Scanner sc,
+                             String event, String date, String time) {
+
+    Seat[] bookedSeats = new Seat[seats.length];
+
+    int count = 0;
+    double total = 0;
 
         viewSeats(seats);
 
