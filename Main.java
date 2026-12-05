@@ -26,4 +26,13 @@ public class Main {
 
         viewSeats(seats);
     }
+
+        public static void viewSeats(Seat[] seats) {
+
+        System.out.println("\n=== SEAT LIST ===");
+
+        for (Seat seat : seats) {
+            seat.displayInfo();
+        }
+    }
 }
