@@ -30,9 +30,7 @@ public class Main {
             System.out.println("[2] Book Seats");
             System.out.println("[0] Exit");
 
-            System.out.print("Enter choice: ");
-            int choice = sc.nextInt();
-            sc.nextLine();
+            int choice = readNumber(sc, "Enter choice: ");
 
             if (choice == 1) {
 
