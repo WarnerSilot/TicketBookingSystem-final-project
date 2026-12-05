@@ -67,14 +67,13 @@ public class Main {
         }
     }
 
-
     public static void bookSeats(Seat[] seats, Scanner sc,
-                             String event, String date, String time) {
+                                 String event, String date, String time) {
 
-    Seat[] bookedSeats = new Seat[seats.length];
+        Seat[] bookedSeats = new Seat[seats.length];
 
-    int count = 0;
-    double total = 0;
+        int count = 0;
+        double total = 0;
 
         viewSeats(seats);
 
@@ -118,40 +117,40 @@ public class Main {
             System.out.println("Seat booked successfully.");
         }
 
-            if (count == 0) {
-                System.out.println("No seats selected.");
-                return;
+        if (count == 0) {
+            System.out.println("No seats selected.");
+            return;
         }
 
-            System.out.println("\n=== TICKET SUMMARY ===");
-            System.out.println("Event: " + event);
-            System.out.println("Date: " + date);
-            System.out.println("Time: " + time);
+        System.out.println("\n=== TICKET SUMMARY ===");
+        System.out.println("Event: " + event);
+        System.out.println("Date: " + date);
+        System.out.println("Time: " + time);
 
-            for (int i = 0; i < count; i++) {
+        for (int i = 0; i < count; i++) {
 
             System.out.println("Seat: "
-                   + bookedSeats[i].getSeatNumber()
-                   + " | PHP " + bookedSeats[i].getPrice());
+                    + bookedSeats[i].getSeatNumber()
+                    + " | PHP " + bookedSeats[i].getPrice());
         }
 
-            System.out.println("Total Seats: " + count);
-            System.out.println("Total: PHP " + total);
-            System.out.println("Booking successful!");
+        System.out.println("Total Seats: " + count);
+        System.out.println("Total: PHP " + total);
+        System.out.println("Booking successful!");
+    }
 
-            public static int readNumber(Scanner sc, String message) {
+    public static int readNumber(Scanner sc, String message) {
 
-            System.out.print(message);
+        System.out.print(message);
 
-            if (!sc.hasNextInt()) {
-                 sc.nextLine();
-                 return -1;
-        }
-
-            int number = sc.nextInt();
+        if (!sc.hasNextInt()) {
             sc.nextLine();
-
-            return number;
+            return -1;
         }
+
+        int number = sc.nextInt();
+        sc.nextLine();
+
+        return number;
     }
 }
