@@ -44,8 +44,8 @@ public class Main {
 
             } else if (choice == 2) {
 
-                bookSeats(seats, sc); 
-                
+                bookSeats(seats, sc);
+
             } else if (choice == 0) {
 
                 System.out.println("Thank you!");
@@ -67,8 +67,10 @@ public class Main {
         for (Seat seat : seats) {
             seat.displayInfo();
         }
+    }
 
-            public static void bookSeats(Seat[] seats, Scanner sc) {
+
+    public static void bookSeats(Seat[] seats, Scanner sc) {
 
         viewSeats(seats);
 
@@ -106,6 +108,5 @@ public class Main {
 
             System.out.println("Seat booked successfully.");
         }
-      }
     }
 }
