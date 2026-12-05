@@ -4,6 +4,8 @@ public class Main {
 
     public static void main(String[] args) {
 
+        Scanner sc = new Scanner(System.in);
+
         String event = "School Concert";
         String date = "December 20, 2026";
         String time = "6:00 PM";
