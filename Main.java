@@ -23,5 +23,7 @@ public class Main {
         System.out.println("Event: " + event);
         System.out.println("Date: " + date);
         System.out.println("Time: " + time);
+
+        viewSeats(seats);
     }
 }
