@@ -10,5 +10,26 @@ public abstract class Seat {
         this.type = type;
         this.price = price;
         this.status = "Open";
+
+            public String getSeatNumber() {
+        return seatNumber;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public double getBasePrice() {
+        return price;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public abstract double getPrice();
+
+    public abstract void displayInfo();
+        
     }
 }
