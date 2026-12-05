@@ -112,6 +112,11 @@ public class Main {
             Bookable booking = selected;
             booking.book();
 
+            bookedSeats[count] = selected;
+            count++;
+
+            total = total + selected.getPrice();
+
             System.out.println("Seat booked successfully.");
         }
     }
