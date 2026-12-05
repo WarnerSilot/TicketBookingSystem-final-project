@@ -23,15 +23,44 @@ public class Main {
             new VipSeat("B5", 200)
         };
 
-        System.out.println("=== TICKET BOOKING SYSTEM ===");
-        System.out.println("Event: " + event);
-        System.out.println("Date: " + date);
-        System.out.println("Time: " + time);
+        while (true) {
 
-        viewSeats(seats);
+            System.out.println("\n=== TICKET BOOKING SYSTEM ===");
+            System.out.println("[1] View Seats");
+            System.out.println("[2] Book Seats");
+            System.out.println("[0] Exit");
+
+            System.out.print("Enter choice: ");
+            int choice = sc.nextInt();
+            sc.nextLine();
+
+            if (choice == 1) {
+
+                System.out.println("Event: " + event);
+                System.out.println("Date: " + date);
+                System.out.println("Time: " + time);
+
+                viewSeats(seats);
+
+            } else if (choice == 2) {
+
+                System.out.println("Booking feature coming soon.");
+
+            } else if (choice == 0) {
+
+                System.out.println("Thank you!");
+                break;
+
+            } else {
+
+                System.out.println("Invalid choice.");
+            }
+        }
+
+        sc.close();
     }
 
-        public static void viewSeats(Seat[] seats) {
+    public static void viewSeats(Seat[] seats) {
 
         System.out.println("\n=== SEAT LIST ===");
 
