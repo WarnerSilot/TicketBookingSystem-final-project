@@ -67,5 +67,45 @@ public class Main {
         for (Seat seat : seats) {
             seat.displayInfo();
         }
+
+            public static void bookSeats(Seat[] seats, Scanner sc) {
+
+        viewSeats(seats);
+
+        while (true) {
+
+            System.out.print("Enter seat number (0 to finish): ");
+            String number = sc.nextLine().trim();
+
+            if (number.equals("0")) {
+                break;
+            }
+
+            Seat selected = null;
+
+            for (Seat seat : seats) {
+
+                if (seat.getSeatNumber().equalsIgnoreCase(number)) {
+                    selected = seat;
+                    break;
+                }
+            }
+
+            if (selected == null) {
+                System.out.println("Seat not found.");
+                continue;
+            }
+
+            if (selected.getStatus().equals("Booked")) {
+                System.out.println("Seat is already booked.");
+                continue;
+            }
+
+            Bookable booking = selected;
+            booking.book();
+
+            System.out.println("Seat booked successfully.");
+        }
+      }
     }
 }
