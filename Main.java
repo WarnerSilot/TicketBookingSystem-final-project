@@ -44,8 +44,8 @@ public class Main {
 
             } else if (choice == 2) {
 
-                System.out.println("Booking feature coming soon.");
-
+                bookSeats(seats, sc); 
+                
             } else if (choice == 0) {
 
                 System.out.println("Thank you!");
