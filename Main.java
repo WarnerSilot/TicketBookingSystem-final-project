@@ -44,7 +44,7 @@ public class Main {
 
             } else if (choice == 2) {
 
-                bookSeats(seats, sc);
+                bookSeats(seats, sc, event, date, time);
 
             } else if (choice == 0) {
 
