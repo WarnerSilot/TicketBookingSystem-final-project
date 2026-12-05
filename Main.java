@@ -138,5 +138,20 @@ public class Main {
             System.out.println("Total Seats: " + count);
             System.out.println("Total: PHP " + total);
             System.out.println("Booking successful!");
+
+            public static int readNumber(Scanner sc, String message) {
+
+            System.out.print(message);
+
+            if (!sc.hasNextInt()) {
+                 sc.nextLine();
+                 return -1;
+        }
+
+            int number = sc.nextInt();
+            sc.nextLine();
+
+            return number;
+        }
     }
 }
