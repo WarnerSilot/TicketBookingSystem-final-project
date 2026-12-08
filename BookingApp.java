@@ -42,7 +42,7 @@ public class BookingApp {
 
             } else if (choice == 2) {
 
-                bookSeats(seats, sc, event, date, time);
+                 bookSeats(seats, sc, event);
 
             } else if (choice == 0) {
 
