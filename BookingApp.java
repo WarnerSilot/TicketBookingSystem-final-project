@@ -6,9 +6,9 @@ public class BookingApp {
 
         Scanner sc = new Scanner(System.in);
 
-        String event = "School Concert";
-        String date = "December 20, 2026";
-        String time = "6:00 PM";
+        Event event = new Event("School Concert",
+                        "December 20, 2026",
+                        "6:00 PM");
 
         Seat[] seats = {
             new RegularSeat("A1", 150),
