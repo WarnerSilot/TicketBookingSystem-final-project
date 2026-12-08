@@ -1,6 +1,6 @@
 public interface Bookable {
 
-    void book();
+    boolean book();
 
-    void cancel();
+    boolean cancel();
 }
