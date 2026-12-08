@@ -34,11 +34,11 @@ public class BookingApp {
 
             if (choice == 1) {
 
-                System.out.println("Event: " + event);
-                System.out.println("Date: " + date);
-                System.out.println("Time: " + time);
+                System.out.println("Event: " + event.getName());
+                System.out.println("Date: " + event.getDate());
+                System.out.println("Time: " + event.getTime());
 
-                viewSeats(seats);
+            viewSeats(seats);
 
             } else if (choice == 2) {
 
