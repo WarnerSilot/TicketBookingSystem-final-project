@@ -68,7 +68,7 @@ public class BookingApp {
     }
 
     public static void bookSeats(Seat[] seats, Scanner sc,
-                                 String event, String date, String time) {
+                             Event event) {
 
         Seat[] bookedSeats = new Seat[seats.length];
 
