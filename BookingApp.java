@@ -123,9 +123,9 @@ public class BookingApp {
         }
 
         System.out.println("\n=== TICKET SUMMARY ===");
-        System.out.println("Event: " + event);
-        System.out.println("Date: " + date);
-        System.out.println("Time: " + time);
+        System.out.println("Event: " + event.getName());
+        System.out.println("Date: " + event.getDate());
+        System.out.println("Time: " + event.getTime());
 
         for (int i = 0; i < count; i++) {
 
