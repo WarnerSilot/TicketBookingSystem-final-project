@@ -11,7 +11,7 @@ public class RegularSeat extends Seat {
 
     @Override
     public void displayInfo() {
-        System.out.println(getSeatNumber() + " | Regular | PHP "
-                + getPrice() + " | " + getStatus());
+        System.out.printf("%-4s | %-7s | PHP %7.2f | %s%n",
+                getSeatNumber(), "Regular", getPrice(), getStatus());
     }
 }
