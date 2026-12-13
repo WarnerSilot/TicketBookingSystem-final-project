@@ -1,17 +1,17 @@
-public class VipSeat extends Seat {
+public class RegularSeat extends Seat {
 
-    public VipSeat(String seatNumber, double price) {
-        super(seatNumber, "VIP", price);
+    public RegularSeat(String seatNumber, double price) {
+        super(seatNumber, "Regular", price);
     }
 
     @Override
     public double getPrice() {
-        return getBasePrice() + 100;
+        return getBasePrice();
     }
 
     @Override
     public void displayInfo() {
         System.out.printf("%-4s | %-7s | PHP %7.2f | %s%n",
-                getSeatNumber(), "VIP", getPrice(), getStatus());
+                getSeatNumber(), "Regular", getPrice(), getStatus());
     }
 }
